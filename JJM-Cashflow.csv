@@ -1,0 +1,323 @@
+Date,Description,Amount
+01/07/2025,Cash In,23785
+,Sales,15998
+,Grocery,20935
+,Gallon Water,105
+02/07/2025,Sales,13135
+03/07/2025,Sales,9441
+04/07/2025,Sales,15287
+,Miscellaneous Expense,200
+05/07/2025,Sales,24320
+,Employee Salary,2000
+,Cigarette,9743
+,Bread,744
+,Grocery,5363
+,Miscellaneous Expense,1670
+06/07/2025,Sales,17634
+,Grocery,10284
+,Bread,150
+,Miscellaneous Expense,600
+07/07/2025,Sales,12428
+08/07/2025,Sales,5770
+,Employee Salary,2000
+,Miscellaneous Expense,5970
+,Bank Deposit,60000
+16/07/2025,Bank Withdraw,30000
+,Sales,7705
+,Bread,840
+,Perishables,1520
+,Grocery,1117
+,Miscellaneous Expense,100
+17/07/2025,Bank Withdraw,30000
+,Sales,9937
+,Softdrinks,14177
+,Grocery,12766
+,Miscellaneous Expense,1398
+,Perishables,1250
+,Frozen products,4828
+18/07/2025,Sales,11440
+,Grocery,43167
+,Miscellaneous Expense,600
+19/07/2025,Sales,15745
+,Grocery,8417
+,Cigarette,5003
+,Miscellaneous Expense,945
+20/07/2025,Sales,7300
+,Miscellaneous Expense,2294
+21/07/2025,Sales,18723
+,Miscellaneous Expense,1748
+,Grocery,619
+22/07/2025,Sales,15306
+,Miscellaneous Expense,600
+23/07/2025,Sales,14330
+,Miscellaneous Expense,1177
+,Bread,1890
+,Frozen products,460
+24/07/2025,Sales,10886
+,Miscellaneous Expense,1500
+25/07/2025,Bank Withdraw,30000
+,Sales,7062
+,Bread,360
+,Perishables,1720
+,Frozen products,1426
+,Grocery,7592
+,IceCream,20489
+,Miscellaneous Expense,100
+26/07/2025,Sales,12677
+27/07/2025,Sales,10927
+,Miscellaneous Expense,1240
+28/07/2025,Sales,13480
+,Miscellaneous Expense,1850
+,Gallon Water,540
+,Grocery,720
+29/07/2025,Sales,12150
+,Miscellaneous Expense,2042
+,Grocery,16154
+,Alcohol,16343
+,Bread,949
+30/07/2025,Sales,13340
+,Frozen products,1453
+,Operational Expense,4703
+,Grocery,290
+,Cigarette,8500
+,Miscellaneous Expense,100
+31/07/2025,Sales,14445
+01/08/2025,Sales,12473
+,Miscellaneous Expense,1045
+02/08/2025,Sales,18500
+,Cash In,57500
+,Grocery,32747
+,Gallon Water,360
+,Perishables,3235
+,Miscellaneous Expense,4260
+,Employee Salary,2000
+,Cash Out,24950
+03/08/2025,Sales,13405
+,Medicine,180
+,Bread,930
+,Miscellaneous Expense,1350
+,Cash Out,30000
+,Grocery,679
+04/08/2025,Sales,13727
+,Grocery,14521
+05/08/2025,Sales,16716
+,Grocery,27250
+06/08/2025,Sales,9426
+,Miscellaneous Expense,975
+07/08/2025,Sales,8230
+,Miscellaneous Expense,100
+08/08/2025,Sales,10472
+,Cash Out,24000
+09/08/2025,Sales,9048
+,Cash In,5000
+,Grocery,17840
+,Frozen products,1196
+,Bread,1080
+,Gallon Water,435
+10/08/2025,Sales,30893
+,Employee Salary,2000
+,Miscellaneous Expense,100
+11/08/2025,Sales,13580
+,Softdrinks,9634
+12/08/2025,Sales,8599
+,Miscellaneous Expense,1200
+13/08/2025,Sales,14517
+,Grocery,18961
+,Alcohol,621
+,Miscellaneous Expense,1615
+,Perishables,490
+,Cooking Oil,2280
+14/08/2025,Sales,9960
+,Cash In,24000
+,Cash In,943
+,Grocery,18972
+,Alcohol,13327
+,Miscellaneous Expense,1790
+,Cigarette,1500
+,Bread,1110
+,Frozen products,3189
+15/08/2025,Sales,14381
+,Miscellaneous Expense,100
+16/08/2025,Sales,21787
+,Miscellaneous Expense,800
+,Cigarette,16803
+,Grocery,15505
+17/08/2025,Sales,6948
+18/08/2025,Sales,13820
+,Operational Expense,4245
+,Miscellaneous Expense,520
+,Employee Salary,1000
+19/08/2025,Sales,11820
+,Grocery,23139
+,Miscellaneous Expense,900
+,Gallon Water,280
+20/08/2025,Sales,10270
+,Miscellaneous Expense,980
+,Medicine,160
+,Gallon Water,195
+,Supplies,610
+,Perishables,2600
+,Grocery,5226
+21/08/2025,Sales,16704
+,Grocery,2489
+,Perishables,180
+,Gallon Water,90
+,Miscellaneous Expense,522
+,Cash Out,8200
+22/08/2025,Sales,9600
+,Miscellaneous Expense,2036
+,IceCream,9726
+23/08/2025,Sales,18183
+,Cash In,10000
+,Miscellaneous Expense,2315
+,Grocery,20903
+24/08/2025,Sales,22498
+,Miscellaneous Expense,1655
+,Perishables,665
+,Alcohol,7360
+,Grocery,5177
+25/08/2025,Sales,14509
+,Softdrinks,8455
+,Miscellaneous Expense,100
+26/08/2025,Sales,11651
+,Cash In,8200
+,Grocery,1296
+,Alcohol,1663
+,Bread,1062
+,Miscellaneous Expense,470
+,Perishables,1300
+,Frozen products,4314
+,Cash Out,10000
+27/08/2025,Sales,11906
+,Miscellaneous Expense,550
+,Grocery,15717
+,Cash Out,10000
+28/08/2025,Sales,8618
+,Grocery,11313
+,Miscellaneous Expense,100
+29/08/2025,Sales,12776
+,Miscellaneous Expense,1306
+,Grocery,294
+30/08/2025,Sales,18742
+,Miscellaneous Expense,750
+,Employee Salary,3000
+31/08/2025,Sales,27855
+,Cash In,10000
+,Miscellaneous Expense,2984
+,Grocery,41242
+,Perishables,420
+,Cigarette,10070
+01/09/2025,Sales,13250
+,Cash In,18000
+,Frozen products,415
+,Softdrinks,4346
+,Alcohol,8265
+,Perishables,2600
+,Grocery,291
+,Bread,140
+,Gallon Water,150
+02/09/2025,Sales,9139
+,Miscellaneous Expense,3550
+,IceCream,6415
+03/09/2025,Income,14000
+,Miscellaneous Expense,620
+04/09/2025,Sales,18242
+,Cash In,37000
+,Grocery,32086
+,Gallon Water,510
+,Bread,1332
+,Miscellaneous Expense,600
+,Softdrinks,8075
+05/09/2025,Sales,13400
+,Operational Expense,45745
+,Frozen products,7345
+,Cooking Oil,2080
+,Grocery,16439
+06/09/2025,Sales,19816
+,Miscellaneous Expense,1540
+,Grocery,10597
+07/09/2025,Sales,23090
+08/09/2025,Sales,11335
+,Miscellaneous Expense,100
+09/09/2025,Sales,18560
+,Grocery,39013
+10/09/2025,Sales,18560
+,Perishables,1635
+,Grocery,22872
+,Miscellaneous Expense,700
+11/09/2025,Sales,18418
+,Softdrinks,812
+,Miscellaneous Expense,510
+12/09/2025,Sales,13665
+,Medicine,245
+,Miscellaneous Expense,740
+,Supplies,498
+,Frozen products,5000
+,Bread,1440
+,Grocery,3594
+13/09/2025,Sales,8740
+,Miscellaneous Expense,2600
+,Grocery,23099
+14/09/2025,Sales,14396
+,Operational Expense,4641
+,Supplies,448
+15/09/2025,Sales,12400
+,Grocery,5246
+,Miscellaneous Expense,545
+,Perishables,430
+,Alcohol,2484
+,Gallon Water,525
+16/09/2025,Sales,8090
+,Employee Salary,2000
+,Miscellaneous Expense,800
+17/09/2025,Sales,10069
+,Miscellaneous Expense,100
+,Cigarette,7240
+,Grocery,2002
+18/09/2025,Sales,14080
+,Softdrinks,9232
+,Miscellaneous Expense,1465
+,Bread,1200
+,Grocery,5297
+,Perishables,320
+19/09/2025,Sales,8790
+,Cash In,20500
+,IceCream,12249
+,Grocery,35548
+,Miscellaneous Expense,140
+,Medicine,380
+20/09/2025,Sales,22490
+,Grocery,1361
+,Miscellaneous Expense,430
+21/09/2025,Sales,16345
+,Cash Out,20000
+22/09/2025,Sales,10070
+,Miscellaneous Expense,1875
+,Grocery,12390
+,Medicine,296
+,Bread,520
+,Gallon Water,360
+,Frozen products,914
+23/09/2025,Sales,18800
+,Miscellaneous Expense,229
+,Alcohol,2484
+24/09/2025,Sales,10069
+,Miscellaneous Expense,650
+25/09/2025,Sales,10309
+,Miscellaneous Expense,936
+,Bread,1320
+26/09/2025,Sales,9621
+,Miscellaneous Expense,500
+27/09/2025,Sales,16945
+,Cigarette,9913
+,Miscellaneous Expense,1017
+28/09/2025,Sales,10764
+,Miscellaneous Expense,895
+,Perishables,260
+,Grocery,8695
+29/09/2025,Sales,10528
+,Softdrinks,10178
+,Miscellaneous Expense,100
+,Grocery,8906
+30/09/2025,Sales,18462
+,Gallon Water,400

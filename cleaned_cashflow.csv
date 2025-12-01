@@ -1,0 +1,323 @@
+Date,Day_of_Week,Month,Week_Number,Description,Transaction_Type,Expense_Category,Amount,Signed_Amount
+2025-07-01,Tuesday,7,27,Cash In,Income,Revenue,23785,23785
+2025-07-01,Tuesday,7,27,Sales,Income,Revenue,15998,15998
+2025-07-01,Tuesday,7,27,Grocery,Expense,Inventory Purchase,20935,-20935
+2025-07-01,Tuesday,7,27,Gallon Water,Expense,Inventory Purchase,105,-105
+2025-07-02,Wednesday,7,27,Sales,Income,Revenue,13135,13135
+2025-07-03,Thursday,7,27,Sales,Income,Revenue,9441,9441
+2025-07-04,Friday,7,27,Sales,Income,Revenue,15287,15287
+2025-07-04,Friday,7,27,Miscellaneous Expense,Expense,Miscellaneous,200,-200
+2025-07-05,Saturday,7,27,Sales,Income,Revenue,24320,24320
+2025-07-05,Saturday,7,27,Employee Salary,Expense,Personnel,2000,-2000
+2025-07-05,Saturday,7,27,Cigarette,Expense,Inventory Purchase,9743,-9743
+2025-07-05,Saturday,7,27,Bread,Expense,Inventory Purchase,744,-744
+2025-07-05,Saturday,7,27,Grocery,Expense,Inventory Purchase,5363,-5363
+2025-07-05,Saturday,7,27,Miscellaneous Expense,Expense,Miscellaneous,1670,-1670
+2025-07-06,Sunday,7,27,Sales,Income,Revenue,17634,17634
+2025-07-06,Sunday,7,27,Grocery,Expense,Inventory Purchase,10284,-10284
+2025-07-06,Sunday,7,27,Bread,Expense,Inventory Purchase,150,-150
+2025-07-06,Sunday,7,27,Miscellaneous Expense,Expense,Miscellaneous,600,-600
+2025-07-07,Monday,7,28,Sales,Income,Revenue,12428,12428
+2025-07-08,Tuesday,7,28,Sales,Income,Revenue,5770,5770
+2025-07-08,Tuesday,7,28,Employee Salary,Expense,Personnel,2000,-2000
+2025-07-08,Tuesday,7,28,Miscellaneous Expense,Expense,Miscellaneous,5970,-5970
+2025-07-08,Tuesday,7,28,Bank Deposit,Transfer,Transfer,60000,0
+2025-07-16,Wednesday,7,29,Bank Withdraw,Transfer,Transfer,30000,0
+2025-07-16,Wednesday,7,29,Sales,Income,Revenue,7705,7705
+2025-07-16,Wednesday,7,29,Bread,Expense,Inventory Purchase,840,-840
+2025-07-16,Wednesday,7,29,Perishables,Expense,Inventory Purchase,1520,-1520
+2025-07-16,Wednesday,7,29,Grocery,Expense,Inventory Purchase,1117,-1117
+2025-07-16,Wednesday,7,29,Miscellaneous Expense,Expense,Miscellaneous,100,-100
+2025-07-17,Thursday,7,29,Bank Withdraw,Transfer,Transfer,30000,0
+2025-07-17,Thursday,7,29,Sales,Income,Revenue,9937,9937
+2025-07-17,Thursday,7,29,Softdrinks,Expense,Inventory Purchase,14177,-14177
+2025-07-17,Thursday,7,29,Grocery,Expense,Inventory Purchase,12766,-12766
+2025-07-17,Thursday,7,29,Miscellaneous Expense,Expense,Miscellaneous,1398,-1398
+2025-07-17,Thursday,7,29,Perishables,Expense,Inventory Purchase,1250,-1250
+2025-07-17,Thursday,7,29,Frozen products,Expense,Inventory Purchase,4828,-4828
+2025-07-18,Friday,7,29,Sales,Income,Revenue,11440,11440
+2025-07-18,Friday,7,29,Grocery,Expense,Inventory Purchase,43167,-43167
+2025-07-18,Friday,7,29,Miscellaneous Expense,Expense,Miscellaneous,600,-600
+2025-07-19,Saturday,7,29,Sales,Income,Revenue,15745,15745
+2025-07-19,Saturday,7,29,Grocery,Expense,Inventory Purchase,8417,-8417
+2025-07-19,Saturday,7,29,Cigarette,Expense,Inventory Purchase,5003,-5003
+2025-07-19,Saturday,7,29,Miscellaneous Expense,Expense,Miscellaneous,945,-945
+2025-07-20,Sunday,7,29,Sales,Income,Revenue,7300,7300
+2025-07-20,Sunday,7,29,Miscellaneous Expense,Expense,Miscellaneous,2294,-2294
+2025-07-21,Monday,7,30,Sales,Income,Revenue,18723,18723
+2025-07-21,Monday,7,30,Miscellaneous Expense,Expense,Miscellaneous,1748,-1748
+2025-07-21,Monday,7,30,Grocery,Expense,Inventory Purchase,619,-619
+2025-07-22,Tuesday,7,30,Sales,Income,Revenue,15306,15306
+2025-07-22,Tuesday,7,30,Miscellaneous Expense,Expense,Miscellaneous,600,-600
+2025-07-23,Wednesday,7,30,Sales,Income,Revenue,14330,14330
+2025-07-23,Wednesday,7,30,Miscellaneous Expense,Expense,Miscellaneous,1177,-1177
+2025-07-23,Wednesday,7,30,Bread,Expense,Inventory Purchase,1890,-1890
+2025-07-23,Wednesday,7,30,Frozen products,Expense,Inventory Purchase,460,-460
+2025-07-24,Thursday,7,30,Sales,Income,Revenue,10886,10886
+2025-07-24,Thursday,7,30,Miscellaneous Expense,Expense,Miscellaneous,1500,-1500
+2025-07-25,Friday,7,30,Bank Withdraw,Transfer,Transfer,30000,0
+2025-07-25,Friday,7,30,Sales,Income,Revenue,7062,7062
+2025-07-25,Friday,7,30,Bread,Expense,Inventory Purchase,360,-360
+2025-07-25,Friday,7,30,Perishables,Expense,Inventory Purchase,1720,-1720
+2025-07-25,Friday,7,30,Frozen products,Expense,Inventory Purchase,1426,-1426
+2025-07-25,Friday,7,30,Grocery,Expense,Inventory Purchase,7592,-7592
+2025-07-25,Friday,7,30,IceCream,Expense,Inventory Purchase,20489,-20489
+2025-07-25,Friday,7,30,Miscellaneous Expense,Expense,Miscellaneous,100,-100
+2025-07-26,Saturday,7,30,Sales,Income,Revenue,12677,12677
+2025-07-27,Sunday,7,30,Sales,Income,Revenue,10927,10927
+2025-07-27,Sunday,7,30,Miscellaneous Expense,Expense,Miscellaneous,1240,-1240
+2025-07-28,Monday,7,31,Sales,Income,Revenue,13480,13480
+2025-07-28,Monday,7,31,Miscellaneous Expense,Expense,Miscellaneous,1850,-1850
+2025-07-28,Monday,7,31,Gallon Water,Expense,Inventory Purchase,540,-540
+2025-07-28,Monday,7,31,Grocery,Expense,Inventory Purchase,720,-720
+2025-07-29,Tuesday,7,31,Sales,Income,Revenue,12150,12150
+2025-07-29,Tuesday,7,31,Miscellaneous Expense,Expense,Miscellaneous,2042,-2042
+2025-07-29,Tuesday,7,31,Grocery,Expense,Inventory Purchase,16154,-16154
+2025-07-29,Tuesday,7,31,Alcohol,Expense,Inventory Purchase,16343,-16343
+2025-07-29,Tuesday,7,31,Bread,Expense,Inventory Purchase,949,-949
+2025-07-30,Wednesday,7,31,Sales,Income,Revenue,13340,13340
+2025-07-30,Wednesday,7,31,Frozen products,Expense,Inventory Purchase,1453,-1453
+2025-07-30,Wednesday,7,31,Operational Expense,Expense,Operating Expenses,4703,-4703
+2025-07-30,Wednesday,7,31,Grocery,Expense,Inventory Purchase,290,-290
+2025-07-30,Wednesday,7,31,Cigarette,Expense,Inventory Purchase,8500,-8500
+2025-07-30,Wednesday,7,31,Miscellaneous Expense,Expense,Miscellaneous,100,-100
+2025-07-31,Thursday,7,31,Sales,Income,Revenue,14445,14445
+2025-08-01,Friday,8,31,Sales,Income,Revenue,12473,12473
+2025-08-01,Friday,8,31,Miscellaneous Expense,Expense,Miscellaneous,1045,-1045
+2025-08-02,Saturday,8,31,Sales,Income,Revenue,18500,18500
+2025-08-02,Saturday,8,31,Cash In,Income,Revenue,57500,57500
+2025-08-02,Saturday,8,31,Grocery,Expense,Inventory Purchase,32747,-32747
+2025-08-02,Saturday,8,31,Gallon Water,Expense,Inventory Purchase,360,-360
+2025-08-02,Saturday,8,31,Perishables,Expense,Inventory Purchase,3235,-3235
+2025-08-02,Saturday,8,31,Miscellaneous Expense,Expense,Miscellaneous,4260,-4260
+2025-08-02,Saturday,8,31,Employee Salary,Expense,Personnel,2000,-2000
+2025-08-02,Saturday,8,31,Cash Out,Transfer,Transfer,24950,0
+2025-08-03,Sunday,8,31,Sales,Income,Revenue,13405,13405
+2025-08-03,Sunday,8,31,Medicine,Expense,Inventory Purchase,180,-180
+2025-08-03,Sunday,8,31,Bread,Expense,Inventory Purchase,930,-930
+2025-08-03,Sunday,8,31,Miscellaneous Expense,Expense,Miscellaneous,1350,-1350
+2025-08-03,Sunday,8,31,Cash Out,Transfer,Transfer,30000,0
+2025-08-03,Sunday,8,31,Grocery,Expense,Inventory Purchase,679,-679
+2025-08-04,Monday,8,32,Sales,Income,Revenue,13727,13727
+2025-08-04,Monday,8,32,Grocery,Expense,Inventory Purchase,14521,-14521
+2025-08-05,Tuesday,8,32,Sales,Income,Revenue,16716,16716
+2025-08-05,Tuesday,8,32,Grocery,Expense,Inventory Purchase,27250,-27250
+2025-08-06,Wednesday,8,32,Sales,Income,Revenue,9426,9426
+2025-08-06,Wednesday,8,32,Miscellaneous Expense,Expense,Miscellaneous,975,-975
+2025-08-07,Thursday,8,32,Sales,Income,Revenue,8230,8230
+2025-08-07,Thursday,8,32,Miscellaneous Expense,Expense,Miscellaneous,100,-100
+2025-08-08,Friday,8,32,Sales,Income,Revenue,10472,10472
+2025-08-08,Friday,8,32,Cash Out,Transfer,Transfer,24000,0
+2025-08-09,Saturday,8,32,Sales,Income,Revenue,9048,9048
+2025-08-09,Saturday,8,32,Cash In,Income,Revenue,5000,5000
+2025-08-09,Saturday,8,32,Grocery,Expense,Inventory Purchase,17840,-17840
+2025-08-09,Saturday,8,32,Frozen products,Expense,Inventory Purchase,1196,-1196
+2025-08-09,Saturday,8,32,Bread,Expense,Inventory Purchase,1080,-1080
+2025-08-09,Saturday,8,32,Gallon Water,Expense,Inventory Purchase,435,-435
+2025-08-10,Sunday,8,32,Sales,Income,Revenue,30893,30893
+2025-08-10,Sunday,8,32,Employee Salary,Expense,Personnel,2000,-2000
+2025-08-10,Sunday,8,32,Miscellaneous Expense,Expense,Miscellaneous,100,-100
+2025-08-11,Monday,8,33,Sales,Income,Revenue,13580,13580
+2025-08-11,Monday,8,33,Softdrinks,Expense,Inventory Purchase,9634,-9634
+2025-08-12,Tuesday,8,33,Sales,Income,Revenue,8599,8599
+2025-08-12,Tuesday,8,33,Miscellaneous Expense,Expense,Miscellaneous,1200,-1200
+2025-08-13,Wednesday,8,33,Sales,Income,Revenue,14517,14517
+2025-08-13,Wednesday,8,33,Grocery,Expense,Inventory Purchase,18961,-18961
+2025-08-13,Wednesday,8,33,Alcohol,Expense,Inventory Purchase,621,-621
+2025-08-13,Wednesday,8,33,Miscellaneous Expense,Expense,Miscellaneous,1615,-1615
+2025-08-13,Wednesday,8,33,Perishables,Expense,Inventory Purchase,490,-490
+2025-08-13,Wednesday,8,33,Cooking Oil,Expense,Inventory Purchase,2280,-2280
+2025-08-14,Thursday,8,33,Sales,Income,Revenue,9960,9960
+2025-08-14,Thursday,8,33,Cash In,Income,Revenue,24000,24000
+2025-08-14,Thursday,8,33,Cash In,Income,Revenue,943,943
+2025-08-14,Thursday,8,33,Grocery,Expense,Inventory Purchase,18972,-18972
+2025-08-14,Thursday,8,33,Alcohol,Expense,Inventory Purchase,13327,-13327
+2025-08-14,Thursday,8,33,Miscellaneous Expense,Expense,Miscellaneous,1790,-1790
+2025-08-14,Thursday,8,33,Cigarette,Expense,Inventory Purchase,1500,-1500
+2025-08-14,Thursday,8,33,Bread,Expense,Inventory Purchase,1110,-1110
+2025-08-14,Thursday,8,33,Frozen products,Expense,Inventory Purchase,3189,-3189
+2025-08-15,Friday,8,33,Sales,Income,Revenue,14381,14381
+2025-08-15,Friday,8,33,Miscellaneous Expense,Expense,Miscellaneous,100,-100
+2025-08-16,Saturday,8,33,Sales,Income,Revenue,21787,21787
+2025-08-16,Saturday,8,33,Miscellaneous Expense,Expense,Miscellaneous,800,-800
+2025-08-16,Saturday,8,33,Cigarette,Expense,Inventory Purchase,16803,-16803
+2025-08-16,Saturday,8,33,Grocery,Expense,Inventory Purchase,15505,-15505
+2025-08-17,Sunday,8,33,Sales,Income,Revenue,6948,6948
+2025-08-18,Monday,8,34,Sales,Income,Revenue,13820,13820
+2025-08-18,Monday,8,34,Operational Expense,Expense,Operating Expenses,4245,-4245
+2025-08-18,Monday,8,34,Miscellaneous Expense,Expense,Miscellaneous,520,-520
+2025-08-18,Monday,8,34,Employee Salary,Expense,Personnel,1000,-1000
+2025-08-19,Tuesday,8,34,Sales,Income,Revenue,11820,11820
+2025-08-19,Tuesday,8,34,Grocery,Expense,Inventory Purchase,23139,-23139
+2025-08-19,Tuesday,8,34,Miscellaneous Expense,Expense,Miscellaneous,900,-900
+2025-08-19,Tuesday,8,34,Gallon Water,Expense,Inventory Purchase,280,-280
+2025-08-20,Wednesday,8,34,Sales,Income,Revenue,10270,10270
+2025-08-20,Wednesday,8,34,Miscellaneous Expense,Expense,Miscellaneous,980,-980
+2025-08-20,Wednesday,8,34,Medicine,Expense,Inventory Purchase,160,-160
+2025-08-20,Wednesday,8,34,Gallon Water,Expense,Inventory Purchase,195,-195
+2025-08-20,Wednesday,8,34,Supplies,Expense,Operating Expenses,610,-610
+2025-08-20,Wednesday,8,34,Perishables,Expense,Inventory Purchase,2600,-2600
+2025-08-20,Wednesday,8,34,Grocery,Expense,Inventory Purchase,5226,-5226
+2025-08-21,Thursday,8,34,Sales,Income,Revenue,16704,16704
+2025-08-21,Thursday,8,34,Grocery,Expense,Inventory Purchase,2489,-2489
+2025-08-21,Thursday,8,34,Perishables,Expense,Inventory Purchase,180,-180
+2025-08-21,Thursday,8,34,Gallon Water,Expense,Inventory Purchase,90,-90
+2025-08-21,Thursday,8,34,Miscellaneous Expense,Expense,Miscellaneous,522,-522
+2025-08-21,Thursday,8,34,Cash Out,Transfer,Transfer,8200,0
+2025-08-22,Friday,8,34,Sales,Income,Revenue,9600,9600
+2025-08-22,Friday,8,34,Miscellaneous Expense,Expense,Miscellaneous,2036,-2036
+2025-08-22,Friday,8,34,IceCream,Expense,Inventory Purchase,9726,-9726
+2025-08-23,Saturday,8,34,Sales,Income,Revenue,18183,18183
+2025-08-23,Saturday,8,34,Cash In,Income,Revenue,10000,10000
+2025-08-23,Saturday,8,34,Miscellaneous Expense,Expense,Miscellaneous,2315,-2315
+2025-08-23,Saturday,8,34,Grocery,Expense,Inventory Purchase,20903,-20903
+2025-08-24,Sunday,8,34,Sales,Income,Revenue,22498,22498
+2025-08-24,Sunday,8,34,Miscellaneous Expense,Expense,Miscellaneous,1655,-1655
+2025-08-24,Sunday,8,34,Perishables,Expense,Inventory Purchase,665,-665
+2025-08-24,Sunday,8,34,Alcohol,Expense,Inventory Purchase,7360,-7360
+2025-08-24,Sunday,8,34,Grocery,Expense,Inventory Purchase,5177,-5177
+2025-08-25,Monday,8,35,Sales,Income,Revenue,14509,14509
+2025-08-25,Monday,8,35,Softdrinks,Expense,Inventory Purchase,8455,-8455
+2025-08-25,Monday,8,35,Miscellaneous Expense,Expense,Miscellaneous,100,-100
+2025-08-26,Tuesday,8,35,Sales,Income,Revenue,11651,11651
+2025-08-26,Tuesday,8,35,Cash In,Income,Revenue,8200,8200
+2025-08-26,Tuesday,8,35,Grocery,Expense,Inventory Purchase,1296,-1296
+2025-08-26,Tuesday,8,35,Alcohol,Expense,Inventory Purchase,1663,-1663
+2025-08-26,Tuesday,8,35,Bread,Expense,Inventory Purchase,1062,-1062
+2025-08-26,Tuesday,8,35,Miscellaneous Expense,Expense,Miscellaneous,470,-470
+2025-08-26,Tuesday,8,35,Perishables,Expense,Inventory Purchase,1300,-1300
+2025-08-26,Tuesday,8,35,Frozen products,Expense,Inventory Purchase,4314,-4314
+2025-08-26,Tuesday,8,35,Cash Out,Transfer,Transfer,10000,0
+2025-08-27,Wednesday,8,35,Sales,Income,Revenue,11906,11906
+2025-08-27,Wednesday,8,35,Miscellaneous Expense,Expense,Miscellaneous,550,-550
+2025-08-27,Wednesday,8,35,Grocery,Expense,Inventory Purchase,15717,-15717
+2025-08-27,Wednesday,8,35,Cash Out,Transfer,Transfer,10000,0
+2025-08-28,Thursday,8,35,Sales,Income,Revenue,8618,8618
+2025-08-28,Thursday,8,35,Grocery,Expense,Inventory Purchase,11313,-11313
+2025-08-28,Thursday,8,35,Miscellaneous Expense,Expense,Miscellaneous,100,-100
+2025-08-29,Friday,8,35,Sales,Income,Revenue,12776,12776
+2025-08-29,Friday,8,35,Miscellaneous Expense,Expense,Miscellaneous,1306,-1306
+2025-08-29,Friday,8,35,Grocery,Expense,Inventory Purchase,294,-294
+2025-08-30,Saturday,8,35,Sales,Income,Revenue,18742,18742
+2025-08-30,Saturday,8,35,Miscellaneous Expense,Expense,Miscellaneous,750,-750
+2025-08-30,Saturday,8,35,Employee Salary,Expense,Personnel,3000,-3000
+2025-08-31,Sunday,8,35,Sales,Income,Revenue,27855,27855
+2025-08-31,Sunday,8,35,Cash In,Income,Revenue,10000,10000
+2025-08-31,Sunday,8,35,Miscellaneous Expense,Expense,Miscellaneous,2984,-2984
+2025-08-31,Sunday,8,35,Grocery,Expense,Inventory Purchase,41242,-41242
+2025-08-31,Sunday,8,35,Perishables,Expense,Inventory Purchase,420,-420
+2025-08-31,Sunday,8,35,Cigarette,Expense,Inventory Purchase,10070,-10070
+2025-09-01,Monday,9,36,Sales,Income,Revenue,13250,13250
+2025-09-01,Monday,9,36,Cash In,Income,Revenue,18000,18000
+2025-09-01,Monday,9,36,Frozen products,Expense,Inventory Purchase,415,-415
+2025-09-01,Monday,9,36,Softdrinks,Expense,Inventory Purchase,4346,-4346
+2025-09-01,Monday,9,36,Alcohol,Expense,Inventory Purchase,8265,-8265
+2025-09-01,Monday,9,36,Perishables,Expense,Inventory Purchase,2600,-2600
+2025-09-01,Monday,9,36,Grocery,Expense,Inventory Purchase,291,-291
+2025-09-01,Monday,9,36,Bread,Expense,Inventory Purchase,140,-140
+2025-09-01,Monday,9,36,Gallon Water,Expense,Inventory Purchase,150,-150
+2025-09-02,Tuesday,9,36,Sales,Income,Revenue,9139,9139
+2025-09-02,Tuesday,9,36,Miscellaneous Expense,Expense,Miscellaneous,3550,-3550
+2025-09-02,Tuesday,9,36,IceCream,Expense,Inventory Purchase,6415,-6415
+2025-09-03,Wednesday,9,36,Income,Income,Revenue,14000,14000
+2025-09-03,Wednesday,9,36,Miscellaneous Expense,Expense,Miscellaneous,620,-620
+2025-09-04,Thursday,9,36,Sales,Income,Revenue,18242,18242
+2025-09-04,Thursday,9,36,Cash In,Income,Revenue,37000,37000
+2025-09-04,Thursday,9,36,Grocery,Expense,Inventory Purchase,32086,-32086
+2025-09-04,Thursday,9,36,Gallon Water,Expense,Inventory Purchase,510,-510
+2025-09-04,Thursday,9,36,Bread,Expense,Inventory Purchase,1332,-1332
+2025-09-04,Thursday,9,36,Miscellaneous Expense,Expense,Miscellaneous,600,-600
+2025-09-04,Thursday,9,36,Softdrinks,Expense,Inventory Purchase,8075,-8075
+2025-09-05,Friday,9,36,Sales,Income,Revenue,13400,13400
+2025-09-05,Friday,9,36,Operational Expense,Expense,Operating Expenses,45745,-45745
+2025-09-05,Friday,9,36,Frozen products,Expense,Inventory Purchase,7345,-7345
+2025-09-05,Friday,9,36,Cooking Oil,Expense,Inventory Purchase,2080,-2080
+2025-09-05,Friday,9,36,Grocery,Expense,Inventory Purchase,16439,-16439
+2025-09-06,Saturday,9,36,Sales,Income,Revenue,19816,19816
+2025-09-06,Saturday,9,36,Miscellaneous Expense,Expense,Miscellaneous,1540,-1540
+2025-09-06,Saturday,9,36,Grocery,Expense,Inventory Purchase,10597,-10597
+2025-09-07,Sunday,9,36,Sales,Income,Revenue,23090,23090
+2025-09-08,Monday,9,37,Sales,Income,Revenue,11335,11335
+2025-09-08,Monday,9,37,Miscellaneous Expense,Expense,Miscellaneous,100,-100
+2025-09-09,Tuesday,9,37,Sales,Income,Revenue,18560,18560
+2025-09-09,Tuesday,9,37,Grocery,Expense,Inventory Purchase,39013,-39013
+2025-09-10,Wednesday,9,37,Sales,Income,Revenue,18560,18560
+2025-09-10,Wednesday,9,37,Perishables,Expense,Inventory Purchase,1635,-1635
+2025-09-10,Wednesday,9,37,Grocery,Expense,Inventory Purchase,22872,-22872
+2025-09-10,Wednesday,9,37,Miscellaneous Expense,Expense,Miscellaneous,700,-700
+2025-09-11,Thursday,9,37,Sales,Income,Revenue,18418,18418
+2025-09-11,Thursday,9,37,Softdrinks,Expense,Inventory Purchase,812,-812
+2025-09-11,Thursday,9,37,Miscellaneous Expense,Expense,Miscellaneous,510,-510
+2025-09-12,Friday,9,37,Sales,Income,Revenue,13665,13665
+2025-09-12,Friday,9,37,Medicine,Expense,Inventory Purchase,245,-245
+2025-09-12,Friday,9,37,Miscellaneous Expense,Expense,Miscellaneous,740,-740
+2025-09-12,Friday,9,37,Supplies,Expense,Operating Expenses,498,-498
+2025-09-12,Friday,9,37,Frozen products,Expense,Inventory Purchase,5000,-5000
+2025-09-12,Friday,9,37,Bread,Expense,Inventory Purchase,1440,-1440
+2025-09-12,Friday,9,37,Grocery,Expense,Inventory Purchase,3594,-3594
+2025-09-13,Saturday,9,37,Sales,Income,Revenue,8740,8740
+2025-09-13,Saturday,9,37,Miscellaneous Expense,Expense,Miscellaneous,2600,-2600
+2025-09-13,Saturday,9,37,Grocery,Expense,Inventory Purchase,23099,-23099
+2025-09-14,Sunday,9,37,Sales,Income,Revenue,14396,14396
+2025-09-14,Sunday,9,37,Operational Expense,Expense,Operating Expenses,4641,-4641
+2025-09-14,Sunday,9,37,Supplies,Expense,Operating Expenses,448,-448
+2025-09-15,Monday,9,38,Sales,Income,Revenue,12400,12400
+2025-09-15,Monday,9,38,Grocery,Expense,Inventory Purchase,5246,-5246
+2025-09-15,Monday,9,38,Miscellaneous Expense,Expense,Miscellaneous,545,-545
+2025-09-15,Monday,9,38,Perishables,Expense,Inventory Purchase,430,-430
+2025-09-15,Monday,9,38,Alcohol,Expense,Inventory Purchase,2484,-2484
+2025-09-15,Monday,9,38,Gallon Water,Expense,Inventory Purchase,525,-525
+2025-09-16,Tuesday,9,38,Sales,Income,Revenue,8090,8090
+2025-09-16,Tuesday,9,38,Employee Salary,Expense,Personnel,2000,-2000
+2025-09-16,Tuesday,9,38,Miscellaneous Expense,Expense,Miscellaneous,800,-800
+2025-09-17,Wednesday,9,38,Sales,Income,Revenue,10069,10069
+2025-09-17,Wednesday,9,38,Miscellaneous Expense,Expense,Miscellaneous,100,-100
+2025-09-17,Wednesday,9,38,Cigarette,Expense,Inventory Purchase,7240,-7240
+2025-09-17,Wednesday,9,38,Grocery,Expense,Inventory Purchase,2002,-2002
+2025-09-18,Thursday,9,38,Sales,Income,Revenue,14080,14080
+2025-09-18,Thursday,9,38,Softdrinks,Expense,Inventory Purchase,9232,-9232
+2025-09-18,Thursday,9,38,Miscellaneous Expense,Expense,Miscellaneous,1465,-1465
+2025-09-18,Thursday,9,38,Bread,Expense,Inventory Purchase,1200,-1200
+2025-09-18,Thursday,9,38,Grocery,Expense,Inventory Purchase,5297,-5297
+2025-09-18,Thursday,9,38,Perishables,Expense,Inventory Purchase,320,-320
+2025-09-19,Friday,9,38,Sales,Income,Revenue,8790,8790
+2025-09-19,Friday,9,38,Cash In,Income,Revenue,20500,20500
+2025-09-19,Friday,9,38,IceCream,Expense,Inventory Purchase,12249,-12249
+2025-09-19,Friday,9,38,Grocery,Expense,Inventory Purchase,35548,-35548
+2025-09-19,Friday,9,38,Miscellaneous Expense,Expense,Miscellaneous,140,-140
+2025-09-19,Friday,9,38,Medicine,Expense,Inventory Purchase,380,-380
+2025-09-20,Saturday,9,38,Sales,Income,Revenue,22490,22490
+2025-09-20,Saturday,9,38,Grocery,Expense,Inventory Purchase,1361,-1361
+2025-09-20,Saturday,9,38,Miscellaneous Expense,Expense,Miscellaneous,430,-430
+2025-09-21,Sunday,9,38,Sales,Income,Revenue,16345,16345
+2025-09-21,Sunday,9,38,Cash Out,Transfer,Transfer,20000,0
+2025-09-22,Monday,9,39,Sales,Income,Revenue,10070,10070
+2025-09-22,Monday,9,39,Miscellaneous Expense,Expense,Miscellaneous,1875,-1875
+2025-09-22,Monday,9,39,Grocery,Expense,Inventory Purchase,12390,-12390
+2025-09-22,Monday,9,39,Medicine,Expense,Inventory Purchase,296,-296
+2025-09-22,Monday,9,39,Bread,Expense,Inventory Purchase,520,-520
+2025-09-22,Monday,9,39,Gallon Water,Expense,Inventory Purchase,360,-360
+2025-09-22,Monday,9,39,Frozen products,Expense,Inventory Purchase,914,-914
+2025-09-23,Tuesday,9,39,Sales,Income,Revenue,18800,18800
+2025-09-23,Tuesday,9,39,Miscellaneous Expense,Expense,Miscellaneous,229,-229
+2025-09-23,Tuesday,9,39,Alcohol,Expense,Inventory Purchase,2484,-2484
+2025-09-24,Wednesday,9,39,Sales,Income,Revenue,10069,10069
+2025-09-24,Wednesday,9,39,Miscellaneous Expense,Expense,Miscellaneous,650,-650
+2025-09-25,Thursday,9,39,Sales,Income,Revenue,10309,10309
+2025-09-25,Thursday,9,39,Miscellaneous Expense,Expense,Miscellaneous,936,-936
+2025-09-25,Thursday,9,39,Bread,Expense,Inventory Purchase,1320,-1320
+2025-09-26,Friday,9,39,Sales,Income,Revenue,9621,9621
+2025-09-26,Friday,9,39,Miscellaneous Expense,Expense,Miscellaneous,500,-500
+2025-09-27,Saturday,9,39,Sales,Income,Revenue,16945,16945
+2025-09-27,Saturday,9,39,Cigarette,Expense,Inventory Purchase,9913,-9913
+2025-09-27,Saturday,9,39,Miscellaneous Expense,Expense,Miscellaneous,1017,-1017
+2025-09-28,Sunday,9,39,Sales,Income,Revenue,10764,10764
+2025-09-28,Sunday,9,39,Miscellaneous Expense,Expense,Miscellaneous,895,-895
+2025-09-28,Sunday,9,39,Perishables,Expense,Inventory Purchase,260,-260
+2025-09-28,Sunday,9,39,Grocery,Expense,Inventory Purchase,8695,-8695
+2025-09-29,Monday,9,40,Sales,Income,Revenue,10528,10528
+2025-09-29,Monday,9,40,Softdrinks,Expense,Inventory Purchase,10178,-10178
+2025-09-29,Monday,9,40,Miscellaneous Expense,Expense,Miscellaneous,100,-100
+2025-09-29,Monday,9,40,Grocery,Expense,Inventory Purchase,8906,-8906
+2025-09-30,Tuesday,9,40,Sales,Income,Revenue,18462,18462
+2025-09-30,Tuesday,9,40,Gallon Water,Expense,Inventory Purchase,400,-400
